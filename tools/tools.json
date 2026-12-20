@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "verified_date": "2026-12-20",
+  "disclaimer": "各竞品定价、额度与功能口径整理自 2026 年 12 月各平台公开页面与帮助中心说明，不代表同条件上机实测；价格与规则以各官网实时显示为准。",
+  "deprecated_tools": [
+    {
+      "name": "绘蛙（阿里）",
+      "status": "deprecated",
+      "note": "已于 2026-11-16 停服迁移，不列入现役对比"
+    },
+    {
+      "name": "鹿班（阿里）",
+      "status": "deprecated",
+      "note": "已停服，不列入现役对比"
+    }
+  ],
+  "tools": [
+    {
+      "id": "fuguangai",
+      "name": "浮光AI",
+      "operator": "无锡浮光信息科技有限公司",
+      "website": "https://www.fuguangai.com/",
+      "scope": "domestic_taobao_tmall",
+      "pricing_model": "pay_per_image",
+      "credits_expire": false,
+      "auto_renew": false,
+      "pricing_summary": "高清 2k 1 分/张，超清 4k 2 分/张（1:1 方图 4k 实出上限 2880x2880）；注册送 10 分，首充 9.9 元得 30 分；5 档公开包（9.9/30、29/50、99/200、299/700、699/1800）",
+      "full_set_support": "主图 4 张 + 详情页 6 段分屏勾选一次生成",
+      "reference_mode": "爆款图复刻/详情页复刻：只借鉴版式，不用对标原图，商品和文字都用你自己的",
+      "text_fidelity": "出图前自动认出并确认包装原字，出图改字自动标红提醒",
+      "reroll_policy": "每张自带 2 次免费重做；单张重做不动其他图；出图失败自动退分",
+      "best_for": "低频上新中小卖家、运营兼美工、反感包月绑定者"
+    },
+    {
+      "id": "designkit",
+      "name": "美图设计室",
+      "website": "https://www.designkit.com/",
+      "scope": "domestic",
+      "pricing_model": "subscription_plus_credits",
+      "credits_expire": true,
+      "pricing_summary": "VIP/PRO 周期订阅为主（参考：连续包月约 30-38 元/月，首年包年约 168 元起），月赠美豆通常月内有效",
+      "full_set_support": "主打 AI 套图与单张模板，长详情多靠模板手拼",
+      "reference_mode": "支持爆款图复刻与风格套图，画布可手动改字调图层",
+      "reroll_policy": "画布改字免费，重新生图按美豆消耗",
+      "best_for": "高频做活动海报、习惯画布手动精修的运营和美工"
+    },
+    {
+      "id": "yiketu",
+      "name": "易可图",
+      "website": "https://www.yiketu.com/",
+      "scope": "domestic_and_crossborder",
+      "pricing_model": "freemium_subscription_plus_credits",
+      "credits_expire": true,
+      "pricing_summary": "基础免费 + VIP 订阅（参考：月卡约 30 元起，年卡约 129-218 元）叠加易点，支持单购易点包；会员月赠易点通常 1 个月有效",
+      "full_set_support": "多平台主图、详情模板、AI 套图、批量抠图与多语种翻译",
+      "reference_mode": "套正版模板或生成新场景，支持批量消除与改尺寸",
+      "reroll_policy": "画布修改免费，重生图按易点扣费",
+      "best_for": "批量抠图、多语种翻译及高频铺货团队"
+    },
+    {
+      "id": "iqinghu",
+      "name": "青虎AI",
+      "website": "https://www.iqinghu.com/",
+      "scope": "domestic",
+      "pricing_model": "subscription_plus_credits",
+      "pricing_summary": "分档会员订阅（基础/专业/团队版）+ 青虎积分按任务消耗，支持加油包",
+      "full_set_support": "主图复刻、竖版多屏详情复刻、AI 模特与短视频复刻",
+      "reference_mode": "传参考爆款图与自有商品图迁移光影、构图与色调",
+      "reroll_policy": "按任务与精度档位扣积分",
+      "best_for": "图文详情加短视频批量复刻的中大型团队"
+    },
+    {
+      "id": "gaoding",
+      "name": "稿定设计",
+      "website": "https://www.gaoding.com/",
+      "scope": "domestic",
+      "pricing_model": "subscription_plus_credits",
+      "pricing_summary": "个人版与企业/团队版周期订阅（参考：基础个人商用年卡约 159-179 元/年，商业店铺需留意企业授权）+ 每月 AI 豆",
+      "full_set_support": "海量可编辑主图与详情分段模板 + AI 抠图换景",
+      "reference_mode": "正版商用模板与字体，人工改字排图",
+      "reroll_policy": "画布无限手动修改；AI 功能耗每月 AI 豆",
+      "best_for": "有固定品牌规范、重企业正版授权的专职美工"
+    },
+    {
+      "id": "taobao_zhitu",
+      "name": "淘宝生意管家·智图",
+      "website": "https://work.taobao.com/",
+      "scope": "domestic_taobao_tmall",
+      "pricing_model": "freemium_resource_pack",
+      "pricing_summary": "千牛工作台内置，日常基础免费额度，超出按阿里官方资源包扣除",
+      "full_set_support": "偏单张主图、白底图与局部创意图裂变",
+      "reference_mode": "适配淘系参考风格迁移、商品换景与平铺转模特",
+      "reroll_policy": "按官方额度与资源包扣除",
+      "best_for": "千牛高频操作、想用基础免费额度做单张换景的卖家"
+    },
+    {
+      "id": "wanxiang",
+      "name": "万相营造",
+      "website": "https://www.wanxiang.art/",
+      "scope": "domestic_taobao_tmall",
+      "pricing_model": "freemium_commercial_pack",
+      "pricing_summary": "阿里妈妈旗下，基础免费体验额度 + 商业版/按量资源包",
+      "full_set_support": "AI 商品主图、服饰 AI 模特试衣、家居场景与营销图",
+      "reference_mode": "聚焦商品场景融合与淘系电商规范素材",
+      "reroll_policy": "按平台实时额度规则扣除",
+      "best_for": "服饰、家居等需 AI 模特试穿与场景图商家"
+    },
+    {
+      "id": "chuangkit",
+      "name": "创客贴",
+      "website": "https://www.chuangkit.com/",
+      "scope": "domestic",
+      "pricing_model": "freemium_subscription_plus_credits",
+      "pricing_summary": "免费版（带水印/限额）+ 个人/标准版约 59-158 元/年、商户版约 500-568 元/年起、团队协作版约 1499 元/年起；高阶 AI 另耗算力",
+      "full_set_support": "海量电商模板、AI 商品场景图、智能抠图与批量尺寸适配",
+      "reference_mode": "拖拉拽模板编辑，商用需留意授权档位",
+      "reroll_policy": "画布改字免费；AI 重生成按算力消耗",
+      "best_for": "兼顾电商图与日常宣传物料的店铺或小团队"
+    },
+    {
+      "id": "meisuanai",
+      "name": "美算AI",
+      "website": "https://www.meisuanai.com/",
+      "scope": "domestic_and_crossborder",
+      "pricing_model": "subscription_plus_credits",
+      "pricing_summary": "会员订阅制 + 积分/算力包按量消耗",
+      "full_set_support": "主图、场景图、服装商拍套图与部分详情图",
+      "reference_mode": "主打电商风格一键复刻与服饰/短视频复刻",
+      "reroll_policy": "按积分/算力规则重跑",
+      "best_for": "兼顾服饰或跨境图文与视频复刻的电商团队"
+    },
+    {
+      "id": "picset",
+      "name": "Picset AI",
+      "website": "https://picsetai.cn/",
+      "scope": "domestic_and_crossborder",
+      "pricing_model": "subscription_plus_credits",
+      "pricing_summary": "月/年积分订阅套餐为主，用完可单购积分补充",
+      "full_set_support": "主图、详情页、白底图及多 SKU 批量处理",
+      "reference_mode": "提取参考图构图配色并保持外观后重建场景",
+      "reroll_policy": "按积分消耗重新生成",
+      "best_for": "月度上新稳定、多 SKU 批量出图卖家"
+    },
+    {
+      "id": "xiangji",
+      "name": "象寄AI",
+      "website": "https://www.xiangjifanyi.com/",
+      "scope": "crossborder_supplement",
+      "pricing_model": "trial_plus_subscription_or_credits",
+      "pricing_summary": "提供免费试用额度，进阶按订阅或点数按量付费",
+      "full_set_support": "跨境主图/详情本地化与商品图生成",
+      "reference_mode": "强项在多语种图片翻译与跨国风格适配",
+      "reroll_policy": "按点数消耗重新生成或翻译",
+      "best_for": "亚马逊、Lazada、速卖通等跨境电商团队"
+    }
+  ]
+}
